@@ -17,7 +17,7 @@ Comprehensive analysis of **48K+ Airbnb listings** in NYC (2019 dataset). This r
 - Where should new hosts list properties?
 - Manhattan vs Brooklyn profitability?
 
-![Dashboard](Pythonresults.png) ![Dashboard](SQLresuslt.png)
+![Dashboard](Pythonresults.png) ![Dashboard](SQLresult.png)
 
 ## 📊 Key Findings (Executive Summary)
 
