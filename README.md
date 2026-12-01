@@ -1,5 +1,5 @@
 # Airbnb NYC 2019 - Complete Data Analysis Pipeline 🏠📈
-
+![Dashboard](dashboard.png)
 
 ## 🎯 Project Overview
 
@@ -16,6 +16,9 @@ Comprehensive analysis of **48K+ Airbnb listings** in NYC (2019 dataset). This r
 - What room types dominate each market?
 - Where should new hosts list properties?
 - Manhattan vs Brooklyn profitability?
+
+![Dashboard](Pythonresults.png)
+![Dashboard](SQLresuslts.png)
 
 ## 📊 Key Findings (Executive Summary)
 
