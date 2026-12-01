@@ -22,10 +22,10 @@ Comprehensive analysis of **48K+ Airbnb listings** in NYC (2019 dataset). This r
 <table>
   <tr>
     <td>
-      <img src="Pythonresults.png" width="400" alt="Dashboard 1">
+      <img src="Pythonresults.png" width="250" alt="Dashboard 1">
     </td>
     <td>
-      <img src="SQLresult.png" width="400" alt="Dashboard 2">
+      <img src="SQLresult.png" width="650" alt="Dashboard 2">
     </td>
   </tr>
 </table>
